@@ -1,0 +1,6 @@
+{
+  "name": "Salary Lens",
+  "description": "Interactive PKR salary analytics and compensation prediction dashboard connected to a FastAPI backend.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
